@@ -10,8 +10,8 @@ export const config = {
   mongodbUri: process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/multi_courier_platform',
   urbanebolt: {
     apiUrl: process.env.URBANEBOLT_API_URL || 'https://uat.urbanebolt.in/api/v1',
-    username: process.env.URBANEBOLT_USERNAME || 'info@urbanebolt.com',
-    password: process.env.URBANEBOLT_PASSWORD || 'EKIcygsLVV5RCtPZ',
+    username: process.env.URBANEBOLT_USERNAME || 'username type here',
+    password: process.env.URBANEBOLT_PASSWORD || 'password type here',
   }
 };
 
